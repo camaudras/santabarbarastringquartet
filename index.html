@@ -327,6 +327,113 @@
         grid-template-columns: 1fr;
       }
     }
+
+    /* =========================================================
+       LOCAL EXPERIENCE — COASTAL EDITORIAL FEATURE
+       ========================================================= */
+
+    .local-experience {
+      padding-block: clamp(3.5rem, 7vw, 7rem);
+    }
+
+    .local-experience .local-experience-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      align-items: center;
+      gap: clamp(2rem, 5vw, 5.5rem);
+    }
+
+    .local-experience-photo {
+      position: relative;
+      margin: 0;
+      min-width: 0;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      border-radius: 48% 48% 0.5rem 0.5rem / 31% 31% 0.5rem 0.5rem;
+      background: #dce3e1;
+    }
+
+    .local-experience-photo img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 68%;
+    }
+
+    .local-experience-copy {
+      min-width: 0;
+      text-align: left;
+    }
+
+    .local-experience-copy h2 {
+      max-width: 13ch;
+      margin: 0.7rem 0 1.4rem;
+      font-size: clamp(2.65rem, 4.1vw, 4.35rem);
+      line-height: 1.02;
+      text-wrap: balance;
+    }
+
+    .local-experience-copy .lede {
+      max-width: 36ch;
+      margin: 0;
+      font-size: clamp(1.25rem, 1.8vw, 1.65rem);
+      line-height: 1.45;
+    }
+
+    .local-experience-copy .featured-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.65rem;
+      width: 100%;
+      max-width: 32rem;
+      margin: 2rem 0 0;
+    }
+
+    .local-experience-copy .featured-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-width: 0;
+      min-height: 3.3rem;
+      padding: 0.7rem 0.5rem;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    @media (max-width: 900px) {
+      .local-experience .local-experience-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2.5rem;
+        justify-items: center;
+      }
+
+      .local-experience-photo {
+        width: min(100%, 32rem);
+      }
+
+      .local-experience-copy {
+        width: 100%;
+        text-align: center;
+      }
+
+      .local-experience-copy h2,
+      .local-experience-copy .lede,
+      .local-experience-copy .featured-row {
+        margin-inline: auto;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .local-experience-photo {
+        aspect-ratio: 4 / 5;
+      }
+
+      .local-experience-copy h2 {
+        font-size: clamp(2.35rem, 9vw, 3rem);
+      }
+    }
   </style>
 </head>
 
@@ -860,61 +967,76 @@
          LOCAL EXPERIENCE
          ===================================================== -->
 
-    <section class="section section--cream">
+    <section class="section section--cream local-experience">
 
-      <div class="container center">
+      <div class="container local-experience-grid">
 
-        <span class="eyebrow">
-          Local experience
-        </span>
-
-        <h2>
-          At home in Santa Barbara's most beautiful settings.
-        </h2>
-
-        <p class="lede">
-          Our musicians perform celebrations across the coast, wine country,
-          gardens, historic courtyards and destination venues throughout the
-          region.
-        </p>
-
-        <div class="featured-row">
-
-          <a
-            class="featured-link"
-            href="https://www.theknot.com/marketplace/santa-barbara-string-quartet-santa-barbara-ca-893145"
-            target="_blank"
-            rel="noopener"
+        <figure class="local-experience-photo">
+          <img
+            src="assets/images/coastal-wedding.webp"
+            alt="Rows of wedding ceremony chairs on a coastal lawn overlooking the Pacific Ocean"
+            loading="lazy"
+            decoding="async"
+            width="1067"
+            height="1600"
           >
-            The Knot
-          </a>
+        </figure>
 
-          <a
-            class="featured-link"
-            href="https://www.weddingwire.com/biz/santa-barbara-string-quartet-santa-barbara/e870e91f2d316631.html"
-            target="_blank"
-            rel="noopener"
-          >
-            WeddingWire
-          </a>
+        <div class="local-experience-copy">
 
-          <a
-            class="featured-link"
-            href="https://www.yelp.com/biz/santa-barbara-string-quartet-santa-barbara"
-            target="_blank"
-            rel="noopener"
-          >
-            Yelp
-          </a>
+          <span class="eyebrow">
+            Local experience
+          </span>
 
-          <a
-            class="featured-link"
-            href="https://caratsandcake.com/vendor/santa-barbara-string-quartet"
-            target="_blank"
-            rel="noopener"
-          >
-            Carats &amp; Cake
-          </a>
+          <h2>
+            At home in Santa Barbara's most beautiful settings.
+          </h2>
+
+          <p class="lede">
+            Our musicians perform celebrations across the coast, wine country,
+            gardens, historic courtyards and destination venues throughout the
+            region.
+          </p>
+
+          <div class="featured-row">
+
+            <a
+              class="featured-link"
+              href="https://www.theknot.com/marketplace/santa-barbara-string-quartet-santa-barbara-ca-893145"
+              target="_blank"
+              rel="noopener"
+            >
+              The Knot
+            </a>
+
+            <a
+              class="featured-link"
+              href="https://www.weddingwire.com/biz/santa-barbara-string-quartet-santa-barbara/e870e91f2d316631.html"
+              target="_blank"
+              rel="noopener"
+            >
+              WeddingWire
+            </a>
+
+            <a
+              class="featured-link"
+              href="https://www.yelp.com/biz/santa-barbara-string-quartet-santa-barbara"
+              target="_blank"
+              rel="noopener"
+            >
+              Yelp
+            </a>
+
+            <a
+              class="featured-link"
+              href="https://caratsandcake.com/vendor/santa-barbara-string-quartet"
+              target="_blank"
+              rel="noopener"
+            >
+              Carats &amp; Cake
+            </a>
+
+          </div>
 
         </div>
 
